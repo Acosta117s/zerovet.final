@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Inter', Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #222;
+        }
+        header {
+            position: relative;
+            background-color: #0a2540;
+            color: white;
+            padding: 40px 20px 30px 20px;
+            text-align: center;
+            background-image: url('https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            z-index: 1;
+            box-shadow: 0 4px 24px rgba(10,37,64,0.10);
+        }
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(10, 37, 64, 0.7);
+            z-index: 2;
+        }
+        header > * {
+            position: relative;
+            z-index: 3;
+        }
+        .header-vet-img {
+            position: absolute;
+            right: 20px;
+            bottom: 20px;
+            width: 110px;
+            height: auto;
+            border-radius: 8px;
+            z-index: 4;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        nav {
+            background-color: #163b63;
+            padding: 14px 0 12px 0;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(22,59,99,0.06);
+        }
+        nav a {
+            color: white;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            text-decoration: underline;
+            color: #ffd700;
+        }
+        .services-card {
+            background: #fff;
+            border-radius: 14px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            max-width: 700px;
+            margin: 48px auto 32px auto;
+            padding: 40px 36px 32px 36px;
+            text-align: center;
+        }
+        .services-card h2 {
+            color: #0a2540;
+            font-size: 2.1rem;
+            margin-bottom: 18px;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+            justify-content: center;
+        }
+        .card {
+            background: #f8fafc;
+            padding: 25px;
+            flex: 1 1 260px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            border-radius: 10px;
+            margin: 0 8px;
+            min-width: 220px;
+            max-width: 320px;
+        }
+        .card h3 {
+            color: #163b63;
+            margin-bottom: 12px;
+        }
+        .card ul {
+            padding-left: 18px;
+            text-align: left;
+        }
+        .card li {
+            margin-bottom: 8px;
+            font-size: 1.05rem;
+        }
+        @media (max-width: 900px) {
+            .services-card {
+                padding: 24px 8px 18px 8px;
+            }
+            .services {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+    </head>
+    <body>
+    <header>
+        <h1>Zero Trust Vet Group</h1>
+        <p>Network Build & IT Solutions for SOHO, Private, and In-House Systems</p>
+        <img src="vet.jpg" alt="Vet Logo" class="header-vet-img">
+    </header>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Meet the Team</a>
+    </nav>
+    <section id="services">
+        <div class="services-card">
+            <h2>Our Services</h2>
+            <div class="services">
+                <div class="card">
+                    <h3>Network Build Solutions</h3>
+                    <ul>
+                        <li>LAN & WAN Design</li>
+                        <li>Firewall & Router Setup</li>
+                        <li>Secure Wi-Fi Deployment</li>
+                        <li>Server & Storage Installation</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>SOHO IT Solutions</h3>
+                    <ul>
+                        <li>Home Office Networks</li>
+                        <li>Remote Access & VPN</li>
+                        <li>Backup & Disaster Recovery</li>
+                        <li>Cloud Integration</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Private & In-House IT Management</h3>
+                    <ul>
+                        <li>System Monitoring & Maintenance</li>
+                        <li>User & Device Management</li>
+                        <li>Security Policies & Compliance</li>
+                        <li>Technical Consulting & Support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

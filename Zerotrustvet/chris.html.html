@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chris Albrecht — Network & Security</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#0f1724">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Chris Albrecht</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" role="navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+  <!-- This file has been replaced by chris.html. Please use chris.html for Chris Albrecht's profile. -->
+      <div class="container">
+        <h1>Practical security, systems & project leadership</h1>
+        <p class="lead">I blend operations, security mindset, and hands-on networking experience to deliver reliable solutions.</p>
+        <p><a class="btn" href="#projects">View Projects</a></p>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>I'm a military veteran who has led executive protection teams and run Global Operations Center (GOC) functions—coordinating intelligence, incident response, and protective logistics for high-risk programs. That operational leadership and experience managing complex protective missions inform how I approach secure systems and program delivery.</p>
+        <p>I have designed and overseen multiple security systems and programs for clients, working alongside industry leaders including Gavin de Becker to translate threat assessments into practical protective architectures. These engagements required combining physical security, procedural safeguards, and technical controls—skills that map directly to both security engineering and network engineering roles.</p>
+        <p>Complementing my operational background, I hold CompTIA certifications and completed the Network Engineering course at Cybertex. This combination of leadership, operations, and technical training lets me bridge real-world risk with concrete network and security solutions, and apply them to project delivery, scheduling, and cross-team coordination in professional environments.</p>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="card">
+            <h3>Hypervisor Network</h3>
+            <p>Implemented a secure hypervisor network to support mixed Linux and Windows virtualized environments with efficient resource allocation and segmentation.</p>
+          </article>
+          <article class="card">
+            <h3>Operations & Scheduling</h3>
+            <p>Led multi-stakeholder scheduling and budgeting initiatives to keep complex projects on-time and on-budget.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:romad606@gmail.com">romad606@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/christopher-albrecht-4302a54a" target="_blank" rel="noopener">Christopher Albrecht</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Chris Albrecht</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.querySelector('.nav-toggle');
+      const nav = document.getElementById('site-nav');
+
+      toggle.addEventListener('click', function () {
+        const expanded = this.getAttribute('aria-expanded') === 'true' || false;
+        this.setAttribute('aria-expanded', !expanded);
+        nav.classList.toggle('open');
+      });
+
+      // Close mobile nav when a link is clicked
+      nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }));
+    })();
+  </script>
+</body>
+</html>
